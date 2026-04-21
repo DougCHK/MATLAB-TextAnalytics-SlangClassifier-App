@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Info>
+    <Category UUID="FileClassCategory">
+        <Label UUID="design"/>
+    </Category>
+    <Category UUID="Deployment_Category_9aa53f12-8d8e-44f8-99d7-26236bd7c8ef">
+        <Label UUID="Deployment_MainFile_9aa53f12-8d8e-44f8-99d7-26236bd7c8ef"/>
+    </Category>
+</Info>
